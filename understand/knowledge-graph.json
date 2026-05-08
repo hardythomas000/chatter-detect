@@ -1,0 +1,129 @@
+{
+  "version": "1.0",
+  "kind": "codebase",
+  "project": {
+    "name": "chatter-detect",
+    "languages": [
+      "Markdown"
+    ],
+    "frameworks": [
+      "unknown"
+    ],
+    "description": "Generated static file-level graph for mobile viewing.",
+    "analyzedAt": "2026-05-08T13:19:49.1880667Z",
+    "gitCommitHash": "fb8d7658dd6db6e9358cc8775833e71778557a23"
+  },
+  "nodes": [
+    {
+      "id": "project:chatter-detect",
+      "type": "module",
+      "name": "chatter-detect",
+      "summary": "chatter-detect project root",
+      "tags": [
+        "project"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:IDEA.md",
+      "type": "document",
+      "name": "IDEA.md",
+      "filePath": "IDEA.md",
+      "summary": "Project file: IDEA.md",
+      "tags": [
+        "root",
+        "Markdown"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:README.md",
+      "type": "document",
+      "name": "README.md",
+      "filePath": "README.md",
+      "summary": "Project file: README.md",
+      "tags": [
+        "root",
+        "Markdown"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:notes/conversation-notes.md",
+      "type": "document",
+      "name": "conversation-notes.md",
+      "filePath": "notes/conversation-notes.md",
+      "summary": "Project file: notes/conversation-notes.md",
+      "tags": [
+        "notes",
+        "Markdown"
+      ],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "project:chatter-detect",
+      "target": "file:IDEA.md",
+      "type": "contains",
+      "direction": "forward",
+      "description": "Project contains IDEA.md",
+      "weight": 0.7
+    },
+    {
+      "source": "project:chatter-detect",
+      "target": "file:README.md",
+      "type": "contains",
+      "direction": "forward",
+      "description": "Project contains README.md",
+      "weight": 0.7
+    },
+    {
+      "source": "project:chatter-detect",
+      "target": "file:notes/conversation-notes.md",
+      "type": "contains",
+      "direction": "forward",
+      "description": "Project contains notes/conversation-notes.md",
+      "weight": 0.7
+    }
+  ],
+  "layers": [
+    {
+      "id": "layer:notes",
+      "name": "notes",
+      "description": "Files under notes",
+      "nodeIds": [
+        "file:notes/conversation-notes.md"
+      ]
+    },
+    {
+      "id": "layer:root",
+      "name": "root",
+      "description": "Files under root",
+      "nodeIds": [
+        "file:IDEA.md",
+        "file:README.md"
+      ]
+    }
+  ],
+  "tour": [
+    {
+      "order": 1,
+      "title": "Project overview",
+      "description": "Start at the project node, then inspect major folders/files.",
+      "nodeIds": [
+        "project:chatter-detect"
+      ]
+    },
+    {
+      "order": 2,
+      "title": "Source files",
+      "description": "Use search or the file explorer to jump into specific files.",
+      "nodeIds": [
+        "file:IDEA.md",
+        "file:README.md",
+        "file:notes/conversation-notes.md"
+      ]
+    }
+  ]
+}
